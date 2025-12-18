@@ -1,0 +1,10 @@
+/home/student/cdl_2024_student/external_libs/apriltags-cpp/CMakeFiles/rebuild_cache.dir
+/home/student/cdl_2024_student/external_libs/apriltags-cpp/CMakeFiles/edit_cache.dir
+/home/student/cdl_2024_student/external_libs/apriltags-cpp/src/CMakeFiles/rebuild_cache.dir
+/home/student/cdl_2024_student/external_libs/apriltags-cpp/src/CMakeFiles/edit_cache.dir
+/home/student/cdl_2024_student/external_libs/apriltags-cpp/src/CMakeFiles/maketags.dir
+/home/student/cdl_2024_student/external_libs/apriltags-cpp/src/CMakeFiles/gltest.dir
+/home/student/cdl_2024_student/external_libs/apriltags-cpp/src/CMakeFiles/quadtest.dir
+/home/student/cdl_2024_student/external_libs/apriltags-cpp/src/CMakeFiles/tagtest.dir
+/home/student/cdl_2024_student/external_libs/apriltags-cpp/src/CMakeFiles/camtest.dir
+/home/student/cdl_2024_student/external_libs/apriltags-cpp/src/CMakeFiles/apriltags.dir
